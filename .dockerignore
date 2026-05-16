@@ -1,0 +1,9 @@
+**/node_modules/
+**/target/
+**/.idea/
+**/.vscode/
+**/.git/
+**/dist/
+**/build/
+.dockerignore
+.gitignore
